@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" role="img" aria-labelledby="t">
+<title id="t">Five small drawings on one line, each with one thing lit: an answer between two people, a price crossing its alert, a sentence in a book, a free card in a rack, a block on a page</title>
+<style>
+.l{fill:#ffbe2e;animation:on .5s ease-out both} .a{animation-delay:.3s} .b{animation-delay:.6s} .c{animation-delay:.9s} .d{animation-delay:1.2s} .e{animation-delay:1.5s}
+@keyframes on{from{fill:#ffffff}} @media (prefers-reduced-motion:reduce){.l{animation:none}}
+</style>
+<g fill="none" stroke="#1f2328" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="62" cy="112" r="17" fill="#ffffff"/><path d="M30 180v-8a32 32 0 0 1 64 0v8" fill="#ffffff"/>
+<circle cx="178" cy="112" r="17" fill="#ffffff"/><path d="M146 180v-8a32 32 0 0 1 64 0v8" fill="#ffffff"/>
+<path class="l a" d="M91 32h58a12 12 0 0 1 12 12v24a12 12 0 0 1-12 12h-20l-9 13-9-13h-20a12 12 0 0 1-12-12v-24a12 12 0 0 1 12-12z"/>
+<path d="M107 56l9 9 17-18" stroke="#1f2328"/>
+<path d="M262 76h148" stroke="#9aa3ad" stroke-dasharray="1 9"/>
+<path d="M272 122V170"/><rect x="264" y="134" width="16" height="26" rx="3" fill="#ffffff"/>
+<path d="M300 106V156"/><rect x="292" y="118" width="16" height="28" rx="3" fill="#ffffff"/>
+<path d="M328 116V164"/><rect x="320" y="128" width="16" height="24" rx="3" fill="#ffffff"/>
+<path d="M356 88V148"/><rect x="348" y="98" width="16" height="38" rx="3" fill="#ffffff"/>
+<path d="M384 34V122"/><rect class="l b" x="376" y="48" width="16" height="58" rx="3"/>
+<path d="M540 72C518 56 486 54 460 60V164C486 158 518 160 540 176C562 160 594 158 620 164V60C594 54 562 56 540 72Z" fill="#ffffff"/><path d="M540 72V176"/>
+<path d="M478 84q24-3 44 6M478 106q24-3 44 6M478 128q24-3 44 6M602 84q-24-3-44 6M602 128q-24-3-44 6" stroke="#9aa3ad"/>
+<path class="l c" d="M606 98q-28-3-52 7v16q24-10 52-7z"/>
+<path d="M684 180V60a10 10 0 0 1 10-10h92a10 10 0 0 1 10 10V180" fill="#ffffff"/>
+<rect fill="none" x="698" y="64" width="38" height="17" rx="4"/>
+<rect fill="none" x="744" y="64" width="38" height="17" rx="4"/>
+<rect fill="none" x="698" y="91" width="38" height="17" rx="4"/>
+<rect fill="none" x="744" y="91" width="38" height="17" rx="4"/>
+<rect fill="none" x="698" y="118" width="38" height="17" rx="4"/>
+<rect class="l d" x="744" y="118" width="38" height="17" rx="4"/>
+<rect fill="none" x="698" y="145" width="38" height="17" rx="4"/>
+<rect fill="none" x="744" y="145" width="38" height="17" rx="4"/>
+<path d="M864 38h92v142h-92z" fill="#ffffff"/>
+<rect x="876" y="51" width="68" height="20" rx="3" stroke="#9aa3ad"/><rect x="876" y="81" width="29" height="50" rx="3" stroke="#9aa3ad"/><rect x="876" y="141" width="68" height="27" rx="3" stroke="#9aa3ad"/>
+<rect class="l e" x="916" y="80" width="44" height="50" rx="3" transform="rotate(9 938 105)"/>
+<path d="M8 180H992"/>
+</g>
+</svg>
